@@ -4,7 +4,7 @@ AI & Data Science engineer focused on Python automation, machine learning, self-
 
 - 🌐 Website: [xplain.in](https://profile.xplain.in)
 - 🔭 Building self-hosted trading bots, ML pipelines, and Unreal Engine / WebVR apps
-- 🎓 B.E. in AI & Data Science (Honours in AR, Minor in VR) • BS in Data Science (IIT Madras)
+- 🎓 B.E. in AI & Data Science (Honours in Virtual Reality) • BS in Data Science (IIT Madras)
 
 ---
 
