@@ -2,7 +2,7 @@
 
 AI & Data Science engineer focused on Python automation, machine learning, self-hosted cloud tools, and immersive AR/VR applications.
 
-- 🌐 Website: [omkarghuge.in](https://profile.xplain.in)
+- 🌐 Website: [xplain.in](https://profile.xplain.in)
 - 🔭 Building self-hosted trading bots, ML pipelines, and Unreal Engine / WebVR apps
 - 🎓 B.E. in AI & Data Science (Honours in AR, Minor in VR) • BS in Data Science (IIT Madras)
 
